@@ -39,7 +39,7 @@ int main(int argc, char ** argv)
     string inputstr;
     char ch;
     // silahkan uncomment kode dibawah untuk debugging
-    //cout << "Input tanggal dalam format DD/MM/YYYY:";
+    cout << "Input tanggal dalam format DD/MM/YYYY:";
     cin >> inputstr;
     stringstream ss(inputstr);
     ss >> dayinput >> ch >> monthinput >> ch >> yearinput;
@@ -60,7 +60,7 @@ int main(int argc, char ** argv)
     // ----------------------------------------------------------------------------------------------------------------
     int ageOfYear = yearsOld(inputTgl, currentTgl);
     int ageOfMonth = monthsOld(inputTgl, currentTgl);
-    string dayName = dayOfDate(inputTgl);
+    string dayName = dayOfDate(inputTgl); 
 
     cout << ageOfYear << " " << ageOfMonth << " " << dayName;
     // ----------------------------------------------------------------------------------------------------------------
